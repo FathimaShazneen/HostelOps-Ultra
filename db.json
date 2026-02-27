@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Student User",
+      "email": "student@hostel.com",
+      "password": "student123",
+      "role": "student",
+      "room": "Room 204, Block A"
+    },
+    {
+      "id": 2,
+      "name": "Admin User",
+      "email": "admin@hostel.com",
+      "password": "admin123",
+      "role": "admin",
+      "room": "Office"
+    }
+  ],
+  "complaints": [
+    {
+      "id": 1,
+      "userId": 1,
+      "userName": "Student User",
+      "category": "plumbing",
+      "categoryDisplay": "🚰 Plumbing",
+      "description": "Water leakage from bathroom tap, causing wet floor",
+      "priority": "high",
+      "room": "Room 204, Block A",
+      "status": "pending",
+      "time": "2024-02-27 10:30 AM"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "userName": "Student User",
+      "category": "electrical",
+      "categoryDisplay": "⚡ Electrical",
+      "description": "Fan not working properly, making noise",
+      "priority": "medium",
+      "room": "Room 204, Block A",
+      "status": "progress",
+      "time": "2024-02-27 09:15 AM"
+    }
+  ],
+  "sessions": []
+}
